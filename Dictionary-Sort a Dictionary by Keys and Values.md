@@ -44,3 +44,7 @@ print("Sorted by Values:", sorted_by_values)
 
 ## Result
 
+Successfully wrote a Python program that sorts a dictionary's:
+
+Keys in alphabetical order
+Values in alphabetical order
