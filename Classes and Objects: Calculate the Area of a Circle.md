@@ -28,3 +28,4 @@ print("Area of circle:",circle1.mech(radius))
 <img width="602" height="187" alt="503011062-b35431b5-b7f1-432f-b56a-570bd7fa9944" src="https://github.com/user-attachments/assets/c2e5c69b-c0fc-4e90-bd91-964447f1eefb" />
 
 ## Result
+Successfully wrote a Python program that calculates the area of a circle based on the radius provided by the user. This program uses a class named cse and a method mech to perform the calculation.
