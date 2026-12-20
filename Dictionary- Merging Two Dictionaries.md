@@ -28,3 +28,4 @@ print("Merged Dictionary:", result)
 <img width="543" height="300" alt="503011385-c70e4e1b-1a1e-481b-bde3-637f6149692e" src="https://github.com/user-attachments/assets/2529ca23-ea00-4bbe-88ac-d48107a04087" />
 
 ## Result
+Successfully wrote a Python program that merges two dictionaries and combines their key-value pairs.
